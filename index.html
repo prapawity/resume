@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>PRAPAWIT RESUME</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  </head>
+  <body>
+    <div class="bg-image"></div>
+    <div class="container">
+      <header>
+        <img
+          id="profile-image"
+          src="https://media.licdn.com/dms/image/v2/D5635AQFO38-hWP_kFA/profile-framedphoto-shrink_400_400/B56ZhU5OQrHkAg-/0/1753770943821?e=1760515200&v=beta&t=YOfsGC-Wxnn2RTzUaJYZOYh4WFyD_flEf9nTo54JZ6s"
+          alt="Profile Picture"
+        />
+        <h1>Prapawit</h1>
+        <p class="title">iOS Developer</p>
+        <p class="contact">
+          Email: p.patthasirivichot@gmail.com | Phone: (66) 86-415-3942
+        </p>
+        <button style="font-size:24px" onclick="openLinkedin()">Contact Me <i class="fa fa-linkedin-square"></i></button>
+      </header>
+      <section>
+        <h2>Profile</h2>
+        <p>
+          I’m an iOS developer with over 4 years of experience, mostly in the
+          banking and finance sector. I’ve worked on mobile banking, credit
+          card, and insurance apps, with a focus on creating reliable,
+          user-friendly features. Right now, I’m a Supervisor iOS Developer at
+          Ayudhya Capital Services, where I help lead development on the UChoose
+          app, mentor junior developers, and set coding standards for the team.
+          Before that, I worked at IT One, improving performance of legacy
+          features and building new ones in Agile teams. Earlier in my career at
+          CIMB Thai Bank, I built both internal web tools and core features for
+          their mobile banking app, and CI/CD pipelines. I enjoy mentoring,
+          collaborating, and sharing knowledge, and I’m comfortable working with
+          Swift, Flutter, web technologies (HTML, CSS, JavaScript, Vue, React,
+          Django), and modern iOS architectures (VIP, MVVM, MVC).
+        </p>
+      </section>
+      <section>
+        <h2>Skills</h2>
+        <ul id="skills-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>React</li>
+          <li>Vue.js</li>
+          <li>Django</li>
+          <li>Python</li>
+          <li>Flutter</li>
+          <li>Swift || SwiftUI</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Experience</h2>
+        <div class="exp-item">
+          <h3>Supervisor - iOS Developer <span class="exp-company">Krungsri</span></h3>
+          <p class="exp-date">Apr 2023 - Present · 2 yrs 7 mos | Bangkok, Thailand (Hybrid)</p>
+          <ul>
+            <li>Lead iOS development for UInsure MINT team, implementing insurance and credit card features in UChoose (onboarding, purchase, renewal, hospital locator, ads banner, etc).</li>
+            <li>Mentor and advise new graduate joiners with no iOS experience.</li>
+            <li>Promote positive team culture and continuous improvement.</li>
+            <li>Share and enhance technical knowledge and best practices for the iOS team.</li>
+          </ul>
+          <div class="exp-skills">Skills: iOS Development, Firebase, Git, Agile, Swift, Unit Testing, AppsFlyer</div>
+        </div>
+        <div class="exp-item">
+          <h3>Application Development Analyst <span class="exp-company">IT One</span></h3>
+          <p class="exp-date">Jul 2022 - Mar 2023 · 9 mos | Bangkok, Thailand</p>
+          <ul>
+            <li>Developed and maintained mobile banking app features, including tracking solutions with Google Analytics and AppsFlyer SDK.</li>
+            <li>Refactored and supported core loan and insurance functions, collaborating with third parties and business teams.</li>
+          </ul>
+          <div class="exp-skills">Skills: iOS Development, AppsFlyer, Swift, Google Analytics, RxSwift, Unit Testing</div>
+        </div>
+        <div class="exp-item">
+          <h3>iOS Developer <span class="exp-company">CIMB Thai Bank</span></h3>
+          <p class="exp-date">Jan 2021 - Jun 2022 · 1 yr 6 mos | Bangkok, Thailand</p>
+          <ul>
+            <li>Developed internal web tools (Django, HTML, CSS, JS, Vue.js).</li>
+            <li>Built mobile banking app features using VIP Clean architecture, XCUITest, and CI/CD with Jenkins.</li>
+            <li>Delivered products to marketing using Scrum and Agile.</li>
+          </ul>
+          <div class="exp-skills">Skills: HTML, iOS, JavaScript, Firebase, AppsFlyer, Swift, Vue.js, Django REST, CSS, Jenkins, Robot Framework, Google Analytics, UI Testing</div>
+        </div>
+        <div class="exp-item">
+          <h3>iOS Developer Intern <span class="exp-company">Nextzy Technologies</span></h3>
+          <p class="exp-date">Aug 2020 - Dec 2020 · 5 mos | Thailand</p>
+          <ul>
+            <li>Developed iOS app for a telecom company using MVVM and unit testing.</li>
+            <li>Participated in Agile planning and sprint transitions.</li>
+          </ul>
+          <div class="exp-skills">Skills: iOS Development, Swift, Unit Testing</div>
+        </div>
+        <div class="exp-item">
+          <h3>iOS Developer Intern <span class="exp-company">Wongnai.com</span></h3>
+          <p class="exp-date">May 2020 - Aug 2020 · 4 mos | Thailand</p>
+          <ul>
+            <li>Developed restaurant guide app with high user volume.</li>
+            <li>Worked with UX/UI team to implement new features and refactor legacy Objective-C code.</li>
+          </ul>
+          <div class="exp-skills">Skills: iOS Development, Swift, RxSwift</div>
+        </div>
+      </section>
+      <section>
+        <h2>Education</h2>
+        <ul>
+          <li>B.Sc. in Computer Science, Faculty of Information Technology, King Mongkut's Institute of Technology Ladkrabang (2016-2020)</li>
+        </ul>
+      </section>
+    </div>
+</body>
+<script>
+  function setBgImageHeight() {
+    var container = document.querySelector('.container');
+    var bg = document.querySelector('.bg-image');
+    if (container && bg) {
+      bg.style.minHeight = container.offsetHeight + 'px';
+    }
+  }
+  window.addEventListener('DOMContentLoaded', setBgImageHeight);
+  window.addEventListener('resize', setBgImageHeight);
+
+  function openLinkedin() {
+    window.open("https://www.linkedin.com/in/prapawit-patthasirivichot")
+  }
+</script>
+</html>
